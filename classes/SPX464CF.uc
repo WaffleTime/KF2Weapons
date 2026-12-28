@@ -874,7 +874,7 @@ defaultproperties
      BringUpTime=0.4
      PutDownTime=0.4
      PutDownAnimRate=1.0
-     AttachmentClass=Class'KF2Weapons.SPX464Attachment'
+     AttachmentClass=Class'SPX464Attachment'
      MeshRef="KF2_Weapons.SPX464_1st"
      Mesh=SkeletalMesh'KF2_Weapons.SPX464_1st'
      SleeveNum=0
@@ -883,7 +883,7 @@ defaultproperties
      Skins(1)=Combiner'KF2_Weapons.SPX.SPX_cmb'
      Skins(2)=Combiner'KF_Weapons_Trip_T.Rifles.CBLens_cmb'
      SelectSoundRef="KF_RifleSnd.Rifle_Select"
-     FireModeClass(0)=class'KF2Weapons.SPX464Fire'
+     FireModeClass(0)=class'SPX464Fire'
      SelectAnim="Select"
      SelectAnimRate=1.0
      PickupClass=class'SPX464Pickup'

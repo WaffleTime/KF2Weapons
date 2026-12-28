@@ -538,15 +538,15 @@ defaultproperties
      PlayerIronSightFOV=55 // Fov of the World in ADS
      ZoomedDisplayFOV=45 // Fov of the GUN in ADS
      ZoomInRotation=(Pitch=-910,Yaw=0,Roll=2910)
-     AttachmentClass=Class'KF2Weapons.MosinNagantAttachment'
+     AttachmentClass=Class'MosinNagantAttachment'
      MeshRef="KF2_Weapons.Mosin_1st"
      Mesh=SkeletalMesh'KF2_Weapons.Mosin_1st'
      SleeveNum=0
      SkinRefs(1)="KF2_Weapons.Mosin.Mosin_cmb"
      Skins(1)=Combiner'KF2_Weapons.Mosin.Mosin_cmb'
      SelectSoundRef="KF_RifleSnd.Rifle_Select"
-     FireModeClass(0)=class'KF2Weapons.MosinNagantFire'
-     FireModeClass(1)=class'KF2Weapons.MosinNagantFireB'
+     FireModeClass(0)=class'MosinNagantFire'
+     FireModeClass(1)=class'MosinNagantFireB'
      SelectAnim="Ready"
      SelectAnimRate=1.0
      BringUpTime=1.2
