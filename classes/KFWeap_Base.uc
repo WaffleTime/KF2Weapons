@@ -242,4 +242,5 @@ defaultproperties
      // --- Weapon ------------------------------------------------------
      bModeZeroCanDryFire=True
      FlashBoneName="tip"
+     BobDamping=6.000000
 }

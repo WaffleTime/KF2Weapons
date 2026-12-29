@@ -12,8 +12,8 @@ defaultproperties
      StaticMesh=StaticMesh'KF2_Weapons.pickups.P90_Pickup'
      InventoryType=class'P90PDW'
      Weight=5
-     EquipmentCategoryID=2
-     CorrespondingPerkIndex=2
+     EquipmentCategoryID=3
+     CorrespondingPerkIndex=3
      PickupSound=Sound'KF_RifleSnd.Rifle_Pickup'
      DrawScale=1.000000
      CollisionRadius=25.000000

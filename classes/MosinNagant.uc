@@ -560,6 +560,7 @@ defaultproperties
      Weight=8 //7 KF2
      Priority=200
      Description="This five-shot, bolt-action, internal magazine-fed rifle comes with the bayonet attachment."
+     BobDamping=6.000000
 
      // --- Icons ---
      TraderInfoTexture=texture'KF2_Weapons.Mosin.Mosin_Trader'
