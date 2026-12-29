@@ -645,9 +645,25 @@ simulated function ClientReloadEnd()
     PlayReloadEnd();
 }
 
+
 simulated function ClientFinishReloading()
 {
+    local bool bEndedLocally;
+
+    // bIsReloading is already false if we ended the reload on this client ourselves (fired through
+    // the End anim). The server can finish the same reload on its own tick just before it sees our
+    // interrupt, and this RPC then lands ~ping later, on top of the fire anim.
+    bEndedLocally = !bIsReloading;
+
     bFinishReload = false;
+
+    if (bEndedLocally)
+    {
+        // Skip PlayIdle (it would cut the fire anim) but keep the pending-switch part of the retail version
+        if (Instigator != none && Instigator.Controller != none && Instigator.PendingWeapon != none && Instigator.PendingWeapon != self)
+            Instigator.Controller.ClientSwitchToBestWeapon();
+        return;
+    }
     ScheduleNextFidget();
     Super.ClientFinishReloading();
 }
