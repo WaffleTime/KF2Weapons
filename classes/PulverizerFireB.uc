@@ -160,7 +160,7 @@ defaultproperties
     BlastMomentum=50000.0
     BlastBackOffset=5.0
     MeleeHeadScale=1.25
-    BlastSoundRef="ST_Sounds_02.Pulverizer.Pulverizer_Explode_M"
+    BlastSoundRef="KF2_Weapons.Pulverizer.Pulverizer_Explode_M"
 
     MeleeDamage=300
     weaponRange=90.000000
